@@ -10,7 +10,7 @@
 ## Accompanying Publication
 
 - **[Bayelemabaga: Creating Resources for Bambara NLP](https://aclanthology.org/2025.naacl-long.602/)**
-  Allahsera Auguste Tapo, Kevin Assogba, Christopher M. Homan, M. Mustafa Rafique, and Marcos Zampieri.
+  Allasera Auguste Tapo, Kevin Assogba, Christopher M. Homan, M. Mustafa Rafique, and Marcos Zampieri.
   *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL 2025, Volume 1: Long Papers)*, pp. 12060–12070, April 2025.
   DOI: [10.18653/v1/2025.naacl-long.602](https://doi.org/10.18653/v1/2025.naacl-long.602)
 
@@ -66,7 +66,7 @@ This dataset is licensed under **Creative Commons Attribution-ShareAlike 4.0 Int
         Jean-Jacques Meric and
         Kirill Maslinsky and
         Andrij Rovenchak and
-        Allahsera Auguste Tapo and
+        Allasera Auguste Tapo and
         Sebastien Diarra and
         Christopher Homan and
         Marco Zampieri and

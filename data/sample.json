@@ -1,0 +1,368 @@
+{
+  "train": [
+    {
+      "bam": "Mieru Baa ka maana. Ayiwa!",
+      "fr": "Le recit de Mieru Baa Eh bien! Fanta Maa."
+    },
+    {
+      "bam": "429) «Ala! N dɛmɛ! N dɛmɛ !» ye tiɲɛ ye, nka : «Ala k'i ye dɔ la dɛ !».",
+      "fr": "429) (Prier en disant) : 'Mon Dieu ! Aide-moi ! Aide-moi !', c'est bien, pourvu qu'il te voie donc en train de faire quelque chose !'"
+    },
+    {
+      "bam": "1405) Jiridɔn, sodɔn, jidɔn, yɛrɛdɔn ɲɔgɔn tɛ.",
+      "fr": "1405) Savoir grimper aux arbres, aller à cheval ou nager, (c'est bien, mais) rien ne vaut la connaissance de soi."
+    },
+    {
+      "bam": "2374) Bɔgɔ ma dɛsɛ dibininkurun ma, a n'a jɔkundama don.",
+      "fr": "2374) La petite taille du four à noix de karité ne provient pas d'un manque de mortier, c'est sa taille normale."
+    },
+    {
+      "bam": "3356) Sani mɔgɔ min ka caman wolo, i ka den barikama wolo.",
+      "fr": "3356) Plutôt que d'avoir beaucoup d'enfants, mieux vaut avoir un enfant béni (de Dieu)."
+    },
+    {
+      "bam": "4328) Denmisɛnnin cɛkɔrɔbantan ka kiri man di.",
+      "fr": "4328) Le procès ne peut être que défavorable à un enfant sans vieux (dans sa famille)."
+    },
+    {
+      "bam": "Kɛnɛyaso minnu ka baara jɔlen don Gawo ani Tumutu ni kidali maraw la, k'olu ladilan ka baarakɛminɛnw bila u kɔnɔ ;",
+      "fr": "la réhabilitation et l'équipement des formations sanitaires non fonctionnelles dans les régions de Gao (3), Tombouctou (3) et Kidal (5)."
+    },
+    {
+      "bam": "N'i teri ye sira jugu don i kɔrɔ don o don, a ye teriya dabila o don.",
+      "fr": "Si tu vois tous les jours ton ami prendre une mauvaise route, abandonne cette amitié dès aujourd'hui."
+    },
+    {
+      "bam": "Nin sariya ninnu tɛ sira sɔrɔ abada ni mɔgɔw ma kunnafoni ka ɲɛ furaw tacogo kan.",
+      "fr": "Ce n'est que quand les gens eux-mêmes seront mieux informés que l'utilisation prudente et limitée des médicaments se généralisera."
+    },
+    {
+      "bam": "Naamu kun saalola k'a ko tintin a kunna.",
+      "fr": "On a massé la tête de Naamu et on a pu poser dessus le poids de cette affaire."
+    },
+    {
+      "bam": "a ye a bila a ka baramuso kɔrɔ ka a kɛ o ka baarakɛla ye.",
+      "fr": "Biton confia l'enfant à sa femme préférée pour qu'elle fasse de lui son serviteur."
+    },
+    {
+      "bam": "a sɔrɔla ka laban ni ka na ka na se Suba a ye boli kelen bila Suba mɔgɔw ko o ma ko Suba Masa. ɔ cɛba kɔrɔ sɔrɔla ka laban ni ka na o la tuma min na.",
+      "fr": "Il arriva ensuite à Souba et y laissa un fétiche, celui que l'on nomme Massa de Souba."
+    },
+    {
+      "bam": "o baramuso a ni a ka tɔnjɔnw n be ka minw bila",
+      "fr": "cette femme qui est ma favorite, qui est ma préférée, je te l'offre, Silamakan, elle et les tondion,"
+    },
+    {
+      "bam": "Kɔrɔɲɔgɔnmaya faamuya tnɔbɔcogow la dugumadan ye a gafe bɔlenw mafɔli kɛli ye.",
+      "fr": "Pour comprendre la synonymie et comment en tirer parti, on se référera plus bas à une liste critique d'ouvrages édités."
+    },
+    {
+      "bam": "Ni n bɛ n yɛrɛ ka bolifɛn kan, n bɛ jɔ a ka di n ye cogo min na, yɔrɔ min ka di n ye, waati min ka di n ye walasa ka hakilina falenfalen kɛ togodalamɔgɔw fɛ.",
+      "fr": "Avec mon propre moyen de transport, je m'arrête comme je veux, là où je veux et quand je veux pour échanger avec les populations rurales."
+    },
+    {
+      "bam": "ko ni a ye a soro, an dogonin Dawuda yere tun be yan, ko an tun be nin di a ma wa ?",
+      "fr": "Ses frères remarquèrent :« S'il se trouvait que notre petit frère Daouda soit là, ne lui aurions-nous pas donné cet habit ?"
+    },
+    {
+      "bam": "o san finnen tuma min, sanfinyɛ wulila tuma min, filaninw bɔra tuma min, u ko:",
+      "fr": "Quand le ciel fut noir, quand le vent de pluie se leva, alors les jumeaux sortirent, ils chantèrent :"
+    },
+    {
+      "bam": "Ani fana jɔn o jɔn mana yɛlɛ a kulu kan, o bɛ hɔrɔnya.",
+      "fr": "Et aussi tout esclave qui montera sur le caillou sera anobli."
+    },
+    {
+      "bam": "Dɔw bɛ taa fini kɔrɔ siri jiri la, yaasa bana ka yɛlɛma jiri fɛ.",
+      "fr": "Il y en a qui vont attacher comme sacrifice un vieux pagne à un arbre. Cela pour que la maladie soit transférée à l'arbre."
+    },
+    {
+      "bam": "Kɛlɛ wagati de kitakaw tun bɛ yɛlɛ kulu la.",
+      "fr": "Les gens de Kita montaient sur la montagne en cas de guerre."
+    },
+    {
+      "bam": "Tuma ni Bagi moden jolen tora, a ko dogoke ma: wuli i k'u jaabi.",
+      "fr": "Le petit-fils de Touma et Bagui resta immobile et dit à son petit-frère \"Lève-toi pour leur répondre.\""
+    },
+    {
+      "bam": "U bɛ limaniya fɛn min na, o ka dɔgɔn haali.",
+      "fr": "leur foi est donc médiocre."
+    },
+    {
+      "bam": "A' ye furumusow minɛ koɲuman.",
+      "fr": "Et comportez-vous convenablement envers elles."
+    },
+    {
+      "bam": "Nka, cekoroba ninnu de bi, an te fe ka hali k'u ye tugunni , janko ka sigi k'u lamen.",
+      "fr": "Mais, ces vieux-là, aujourd'hui, nous ne voulons même plus les voir encore, à plus forte raison de les écouter."
+    },
+    {
+      "bam": "Waatinin o kɔ, minnu tun bɛ yɔrɔ kelen in na, olu gɛrɛla Piyɛri la, ko : «Tiyɛn yɛrɛ la, e ye mɔgɔ ninnu dɔ ye. Hali i kumacogo bɛ i janfa. »",
+      "fr": "Peu après, ceux qui se tenaient là s'approchèrent et dirent à Pierre: «Sûrement, toi aussi, tu en es: et d'ailleurs ton langage te trahit.»"
+    },
+    {
+      "bam": "O cogo kelen na, Zaki ni Zan, Zebede denw: minnu tun ye Simɔn jɛɲɔgɔnw ye, olu fana siranna.",
+      "fr": "pareillement Jacques et Jean, fils de Zébédée, les compagnons de Simon."
+    },
+    {
+      "bam": "Ka u to o kuma na hali sa, a yera u cɛ la ani a ko u ye : « Hɛra ka kɛ aw fɛ ! »",
+      "fr": "Tandis qu'ils disaient cela, lui se tint au milieu d'eux et leur dit: «Paix à vous!»"
+    },
+    {
+      "bam": "Ne Fa ye ne ci cogo min, ne fana bɛ aw ci ten.»",
+      "fr": "Comme le Père m'a envoyé, moi aussi je vous envoie.»"
+    },
+    {
+      "bam": "Nka mɔgɔ ninnu bɛ ka ne jalaki ko minnu na, ni o si tɛ tiyɛn ye, se tɛ mɔgɔ si ye ka ne don u bolo : ne ka ko ka taa da masakɛ Sezari yɛrɛ kɔrɔ.»",
+      "fr": "Si, par contre, il n'y a rien de fondé dans les accusations de ces gens-là contre moi, nul n'a le droit de me céder à eux. J'en appelle à César!»"
+    },
+    {
+      "bam": "Ayiwa mɔgɔ si kana a jaasi.",
+      "fr": "Que personne donc ne le méprise."
+    }
+  ],
+  "validation": [
+    {
+      "bam": "Jɛɲɔgɔnya min bɛ an ni e cɛ dannaya la, o ka kɛ ko nafama ye: An bɛ se ka koɲuman minnu kɛ Krista kosɔn, olu bɛɛ ka lakodɔn i bolo fɛ.",
+      "fr": "Puisse cette foi rendre agissant son esprit d'entraide en t'éclairant pleinement sur tout le bien qu'il est en notre pouvoir d'accomplir pour le Christ."
+    },
+    {
+      "bam": "Sankolo sɔnnikɛlaba ka senuya",
+      "fr": "Perfection du grand prêtre céleste"
+    },
+    {
+      "bam": "Aw ka aw timinandiya ɲɔgɔnkanuya sira kan.",
+      "fr": "Persévérez dans la dilection fraternelle."
+    },
+    {
+      "bam": "Min bɛ sɔnjugu da a balima dɔ la, wali ka o jalaki, o tigi bɛ Jɛ sigikan yɛrɛ lagosi ni ka a jalaki.",
+      "fr": "Celui qui médit d'un frère ou qui juge son frère, médit de la Loi et juge la Loi."
+    },
+    {
+      "bam": "Babilɔni jɛkulu, min latɔmɔna Ala fɛ iko aw, o bɛ aw fo. Ne den Mariki fana bɛ aw fo.",
+      "fr": "Celle qui est à Babylone, élue comme vous, vous salue, ainsi que Marc, mon fils."
+    },
+    {
+      "bam": "Anw fana ka kan ka sɔn ka an ni di an balimaw kosɔn.",
+      "fr": "Et nous devons, nous aussi, donner notre vie pour nos frères."
+    },
+    {
+      "bam": "Ne ɲɛ dara a kan minkɛ, ne sinna ka bin a sen kɔrɔ iko su.",
+      "fr": "À sa vue, je tombai à ses pieds, comme mort;"
+    },
+    {
+      "bam": "Jiw tila sabanan kɛra taliji ye, ani mɔgɔw caman sara, katugu jiw tun kunanyara.",
+      "fr": "le tiers des eaux se changea en absinthe, et bien des gens moururent de ces eaux devenues amères."
+    },
+    {
+      "bam": "Siyaw bɛɛ bɛna na ka u biri i ɲɛ kɔrɔ, katugu i ka tilennenya walew dara kɛnɛ kan !\" ».",
+      "fr": "et tous les païens viendront se prosterner devant toi, parce que tu as fait éclater tes vengeances.»"
+    },
+    {
+      "bam": "Ne ye Dugu senu, Zerusalɛmukura jigintɔ ye fana ka bɔ sankolo la, ka bɔ Ala yɔrɔ.",
+      "fr": "Je vis la Cité sainte, Jérusalem nouvelle, qui descendait du ciel, de chez Dieu;"
+    },
+    {
+      "bam": "Ni n taara sila kan n bɛ jalaba kura sɔrɔ.",
+      "fr": "Une fois que je me suis trouvé sur la route j'ai trouvé une grande ceinture neuve."
+    },
+    {
+      "bam": ". i be banabagatow laje ani k'u furake n'i tegew de ye.",
+      "fr": "Vous examinerez et soignerez les malades grâce à vos MAINS."
+    },
+    {
+      "bam": "ji bota dulen don, k'a ke neremuguman ye: o ye nen ye.",
+      "fr": "Le liquide est JAUNE et ÉPAIS : il s'agit de pus."
+    },
+    {
+      "bam": "banabagato fen o fen be se i ma, i b'u nyewolow woloki janko denmisenw)",
+      "fr": "Retournez la paupière de TOUS LES MALADES qui viennent vous consulter (SPÉCIALEMENT LES ENFANTS)"
+    },
+    {
+      "bam": "o dimi be se ka ke baganmanyedimi damine ye.",
+      "fr": "Cette irritation peut marquer le DÉBUT D'UNE CONJONCTIVITE."
+    },
+    {
+      "bam": "ni baganmanyedimi y'a soro, o ye farati ko ye a nye ma.",
+      "fr": "Si une conjonctivite se déclarait l'œil serait en danger."
+    },
+    {
+      "bam": "ji suguya do serila nye la.",
+      "fr": "Un liquide a été projeté dans les deux yeux."
+    },
+    {
+      "bam": "Ɲɛnajɛ ninnu labɛnni bɛ tɔndenw ka bolo kan.",
+      "fr": "L'organisation de ces fêtes était et est encore confiée à des associations traditionnelles de jeunes, les 'tònw'."
+    },
+    {
+      "bam": "U ɲɛdaw n'u farikolo tɔw datugulen don ni dafu ye. Bere kelen kelen b'u kelen kelen bɛɛ bolo.",
+      "fr": "leurs visages et leurs corps sont cachés par des fibres de raffia et ils tiennent chacun un bâton dans la main."
+    },
+    {
+      "bam": "Bamanan jow bɛɛ cɛ la, Ciwara dama de tun dayɛlɛlen don musow ye (Zahan, 1960: 31).",
+      "fr": "De toutes les sociétés d'initiation bamanan, le Ciwara était la seule qui acceptait la participation des femmes (Zahan,1960:31)."
+    },
+    {
+      "bam": "O misali ni sanga bɛnna k'o sabu kɛ tɔn wɛrɛw dilanna dugu wɛrɛw kɔnɔ.",
+      "fr": "Cet exemple fait tache d'huile dans la mesure où de nouveaux tònw voient le jour dans presque tous les villages."
+    },
+    {
+      "bam": "Bamananna kɔrɔlen du tun ye jɛ ye.",
+      "fr": "La caractéristique essentielle de la famille traditionnelle est la communauté."
+    },
+    {
+      "bam": "Ko kɔnnenw bɛ numuya la. Misali: numukɛ ni filamuso tɛ se ka jɛ.",
+      "fr": "Le 'numuya' ou qualité de numu comporte des interdits comme par exemple avoir des rapports sexuels avec une femme peule."
+    },
+    {
+      "bam": "Bamanan maanaw na kungosogow kan, Sigi na kɛ sigifɛnw ka yɛlɛnso ye. Donso ka dɔgɔ min ye sigi faga a si mumɛ kɔnɔ.",
+      "fr": "Dans le bestiaire bamanan Sigi serait le coursier des génies et rares sont les chasseurs qui peuvent se prévaloir d'en avoir tué durant toute leur vie."
+    },
+    {
+      "bam": "Yayoroba bɛ muso ka cɛɲɛ jira, bamananna, cɛɲɛ in sinsinnen don jukunanmugu fila ka bonya kan.",
+      "fr": "Yayoroba symbolise le canon de la beauté féminine en milieu bamanan avec comme élément fondamental d'appréciation le volume des fesses."
+    },
+    {
+      "bam": "O waati bɛɛ ye kelen ye wa dugutigi bɛ balimaya ni bɛn ɲini bɛɛ fɛ.",
+      "fr": "Elle se traduit pendant la fête par la suppression des barrières sociales et par les invitations du chef de village à promouvoir la fraternité et l'entente."
+    },
+    {
+      "bam": "Dage konoma nana, a nana ji la.",
+      "fr": "L'antilope-cheval qui était pleine vint boire."
+    },
+    {
+      "bam": "N'a ye fen o fen tua fo, k'o bila bore kono, k'o da corinno, a be se ka taa o mina n'o sen ye kungo kono.",
+      "fr": "En disant le nom d'un animal et en le mettant dans le sac qu'il refermait bien, il pouvait attraper cet animal par la patte dans la brousse,"
+    },
+    {
+      "bam": "A fo nelemajira ko be se ka teme ni kan?",
+      "fr": "Dites-moi si ma bonne étoile peut continuer à briller après une chose pareille ?"
+    },
+    {
+      "bam": "O ye tiɲɛ ye, o ye tiɲɛ ye ».",
+      "fr": "Comme tu es intelligente Suruku, tu penses à tout, dit une kami d'un air narquois. »"
+    }
+  ],
+  "test": [
+    {
+      "bam": "walasa kow ka segin u cogo koro la, i ka kan k'i denmuso faga!\"",
+      "fr": "Pour te racheter, tu dois tuer ta fille !"
+    },
+    {
+      "bam": "O furance kono, n ye ko caman ye.",
+      "fr": "Et pendant ce temps, j'en ai vu, des choses !..."
+    },
+    {
+      "bam": "A ko ale tora, a bi taa ka taa.",
+      "fr": "Il poursuivit encore son chemin; il s'en fut, s'en fut."
+    },
+    {
+      "bam": "O y'a ta, o y'a sin don a da.",
+      "fr": "Celle-ci le prit et lui donna à téter."
+    },
+    {
+      "bam": "Bama donn'a no fe; a nana ka na i do dugu tigi ka da la, ka sen da tan; bama y'i kun d'a sen kan.",
+      "fr": "Le crocodile pénétra dans le village à sa suite; il vint se mettre devant la porte du chef de village, posa un pied sur le seuil; le crocodile vint poser sa tête sur ce pied."
+    },
+    {
+      "bam": "Bama dama te, ko were don.",
+      "fr": "Il ne s'agissait pas d'un simple crocodile, mais d'autre chose."
+    },
+    {
+      "bam": "A y'i munumunu, a seginna ka na.",
+      "fr": "Il fit demi-tour, il s'éloigna."
+    },
+    {
+      "bam": "Maa kun bora, jama girinna u ka Maa ye u nye la.",
+      "fr": "Maa apparut, la foule se rua, chacun voulant voir Maa de ses propres yeux."
+    },
+    {
+      "bam": "U ye dow sigi fo Gao fan fe",
+      "fr": "Ils en établirent un jusqu'au pays de Gao."
+    },
+    {
+      "bam": "Ba deser'a la, ba y'a to yen.",
+      "fr": "La mère n'ayant pu convaincre son fils abandonna la partie..."
+    },
+    {
+      "bam": "I ka na bo ne ye i ma son Fo a ye moow bila k'i deli",
+      "fr": "Hein ? de venir me voir, et tu aurais refusé."
+    },
+    {
+      "bam": "A ko: fo n'i y'a di yan folo de.",
+      "fr": "Il dit : « À moins que tu ne me l'abandonnes sans conditions... »"
+    },
+    {
+      "bam": "A ye jatigila nyini; a y'a soro a ye « enquête » ke",
+      "fr": "Il cherchait une maison où descendre : il avait mené son enquête"
+    },
+    {
+      "bam": "N b'a nyin'i fe I ka n bila n ka taa n nye da u kan",
+      "fr": "Je te le demande instamment, laisse-moi aller les voir."
+    },
+    {
+      "bam": "A be a jey'u ma koni n te furu ce fila koni ma.",
+      "fr": "« Je n'épouserai pas deux hommes, quoi qu'il en soit."
+    },
+    {
+      "bam": "A y'a ka karafe yelema A ye sira mine u nofe",
+      "fr": "Alors elle tourna bride, elle piqua des deux, à leur suite."
+    },
+    {
+      "bam": "A y'a soro a yere segenna",
+      "fr": "Il se trouva que lui-même était fatigué."
+    },
+    {
+      "bam": "Hali bi i ka kuma ka to a no no Ne fana ka horonya kuma ka To a no no.",
+      "fr": "Et afin que ta parole d'honneur demeure et que demeurent mes légitimes exigences."
+    },
+    {
+      "bam": "Furakise do b'a ka so nka a t'o fe.",
+      "fr": "Il a des cachets à la maison mais il ne les aime pas."
+    },
+    {
+      "bam": "Jinake ko, «N'i ye foro dan, n'a monna, min be san fe, e b'o ta.",
+      "fr": "Le génie : Si tu sèmes ce champ, quand il sera mûr, ce qui est en haut, toi tu le prendras."
+    },
+    {
+      "bam": "Nyama kalaw bolen ko yen, jonw tun be da olu kan.",
+      "fr": "Mis à part les gens de castes, on comptait aussi les esclaves."
+    },
+    {
+      "bam": "Garanke de be sabaraw ni forokow dila, ani muru-foronw ni pan-foronw ani so ni fen caman masiriw.",
+      "fr": "C'est le cordonnier qui fabrique chaussures et sacs, ainsi que les étuis à couteau et les fourreaux de sabres, ainsi que des ornements pour les chevaux et de nombreuses choses.."
+    },
+    {
+      "bam": "Mande dugu caman na, koma-tigi tun ye numu de ye.",
+      "fr": "Dans beaucoup de villages du Mandé, c'est le forgeron qui était le maître du Komo."
+    },
+    {
+      "bam": "I kan'an ka kurun d'a ma.",
+      "fr": "Ne lui donne pas notre pirogue."
+    },
+    {
+      "bam": "U tora ten fo masakɛ denmuso ka kɔɲɔwulituma sera.",
+      "fr": "Ils ne bougeaient pas jusqu'à ce que le moment de la noce de la fille du roi soit arrivé"
+    },
+    {
+      "bam": "A ko de tɛmɛtɔ tun bɛ hakɛ kan.",
+      "fr": "L'affaire en question était en train de dépasser la limite."
+    },
+    {
+      "bam": "Bamulaye, Baduka, Barima, nin maa sabaw bɛɛ jɔlen don ka mobili ninnu natɔ kɔnɔ.",
+      "fr": "Bamoulaye, Badouka et Barima, ces trois personnes restaient debout en attendant ces voitures qui devaient venir"
+    },
+    {
+      "bam": "...dɔnkɛla dɔ jɔlen tora a sen kelen kan.",
+      "fr": "... un danseur est resté debout sur une de ses jambes."
+    },
+    {
+      "bam": "Du kuraw kɔnɔ, banaw ɲɛsigili k'u kunbɛn sanni a ka se tiɲɛniyɔrɔ ma, o de ka fisa.",
+      "fr": "Dans les nouvelles concessions, le mieux est de prévoir et de prévenir les maladies avant qu'elles n'arrivent à l'étape dangereuse"
+    },
+    {
+      "bam": "Nka baara damadɔw bɛ sen na, minnu bɛna kɛ sababu ye k'a kantaama nɔgɔya.",
+      "fr": "Mais certains travaux sont en cours qui feront en sorte qu'il soit facile de passer par là"
+    }
+  ]
+}

@@ -1,59 +1,65 @@
-# BAYƐLƐMABAGA: Parallel French - Bambara Dataset for Machine Learning
+# BAYƐLƐMABAGA: Parallel Bambara–French Dataset
 
 ## Overview
-The Bayelemabaga dataset is a collection of 44562 aligned machine translation ready Bambara-French lines, originating from [Corpus Bambara de Reference](http://cormande.huma-num.fr/corbama/run.cgi/first_form). The dataset is constitued of text extracted from **264** text files, varing from periodicals, books, short stories, blog posts, part of the Bible and the Quran.  
 
-## Snapshot: 46976
-|    |    |
-|:---|---:|
-| **Lines** | **46976** |
-| French Tokens (spacy) | 691312 |
-| Bambara Tokens (daba) | 660732 |
-| French Types | 32018 |
-| Bambara Types | 29382 |
-| Avg. Fr line length | 77.6 |
-| Avg. Bam line length | 61.69 |
-| Number of text sources | 264 |
+**Bayɛlɛmabaga** is a curated, aligned Bambara–French parallel corpus for machine translation and multilingual NLP, originating from the [Corpus Bambara de Référence](http://cormande.huma-num.fr/corbama/run.cgi/first_form). It spans **264** source documents including periodicals, books, short stories, blog posts, and excerpts from the Bible and the Quran.
 
-## Data Splits
-|       |     |       |
-|:-----:|:---:|------:|
-| Train | 80% | 37580 |
-| Valid | 10% | 4698  |
-| Test  | 10% | 4698  |
-||
+> **Recommended release (v1.1.0, Parquet)**: For machine learning and modern Hugging Face `datasets` usage, load the cleaned, deduplicated, leak-free release (**45,750** sentence pairs) directly from Hugging Face: [**`RobotsMaliAI/bayelemabaga`**](https://huggingface.co/datasets/RobotsMaliAI/bayelemabaga).
+> This GitHub repository hosts the original v1.0.1 archive (**46,976** raw lines) in [`./bayelemabaga/`](./bayelemabaga/).
 
-## Remarks
+## Accompanying Publication
 
-* We are working on resolving some last minute misalignment issues.
+- **[Bayelemabaga: Creating Resources for Bambara NLP](https://aclanthology.org/2025.naacl-long.602/)**
+  Allahsera Auguste Tapo, Kevin Assogba, Christopher M. Homan, M. Mustafa Rafique, and Marcos Zampieri.
+  *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL 2025, Volume 1: Long Papers)*, pp. 12060–12070, April 2025.
+  DOI: [10.18653/v1/2025.naacl-long.602](https://doi.org/10.18653/v1/2025.naacl-long.602)
 
-### Maintenance
+## Usage
 
-* This dataset is supposed to be actively maintained.
+```python
+from datasets import load_dataset
 
-### Benchmarks:
+# Loads the cleaned v1.1.0 Parquet release from Hugging Face ("bam-fr" default; "fr-bam" also available)
+ds = load_dataset("RobotsMaliAI/bayelemabaga")
+print(ds["train"][0])
+# {"translation": {"bam": "...", "fr": "..."}}
+```
 
-- `Coming soon`
+## Dataset Statistics
 
-### Sources
+### Hugging Face Release (v1.1.0 — Cleaned, Deduplicated)
 
-- [`sources`](./bayelemabaga/sources.txt)
+| Split | Lines | Share | Avg. Bam Length (chars) | Avg. Fr Length (chars) |
+|:------|------:|------:|------------------------:|-----------------------:|
+| `train` | 36,532 | 79.85% | 64.36 | 80.45 |
+| `validation` | 4,549 | 9.94% | 74.78 | 88.90 |
+| `test` | 4,669 | 10.21% | 39.40 | 57.43 |
+| **Total** | **45,750** | **100%** | **62.85** | **78.94** |
 
-### To note: 
-- ʃ => (sh/shy) sound: Symbol left in the dataset, although not a part of bambara orthography nor French orthography.
+### GitHub Archive (v1.0.1 — Raw)
+
+| Split | Lines | Share |
+|:------|------:|------:|
+| `train` | 37,580 | 80% |
+| `valid` | 4,698 | 10% |
+| `test` | 4,698 | 10% |
+| **Total** | **46,976** | **100%** |
+
+- French tokens (spaCy): `691,312` (`32,018` types) · Bambara tokens (Daba): `660,732` (`29,382` types) · Text sources: `264`
+
+## Sources & Notes
+
+- **Sources**: Full list of the 264 source documents is available in [`bayelemabaga/sources.txt`](./bayelemabaga/sources.txt).
+- **Orthography note**: The character `ʃ` (*sh/shy* sound) is preserved in the corpus, though it is not part of standard Bambara or French orthography.
 
 ## License
 
-- `CC-BY-SA-4.0`
-
-## Version
-
-- `1.0.1`
+This dataset is licensed under **Creative Commons Attribution-ShareAlike 4.0 International ([`CC-BY-SA-4.0`](./LICENSE))**.
 
 ## Citation
 
-```
-@misc{bayelemabagamldataset2022
+```bibtex
+@misc{bayelemabagamldataset2022,
     title={Machine Learning Dataset Development for Manding Languages},
     author={
         Valentin Vydrin and
@@ -66,11 +72,12 @@ The Bayelemabaga dataset is a collection of 44562 aligned machine translation re
         Marco Zampieri and
         Michael Leventhal
     },
-    howpublished = {url{https://github.com/robotsmali-ai/datasets}},
+    howpublished = {\url{https://github.com/robotsmali-ai/datasets}},
     year={2022}
 }
 ```
 
-## Contacts
-- `sdiarra <at> robotsmali.org`
-- `aat3261 <at> rit.edu`
+## Contact
+
+- `sdiarra <at> robotsmali <dot> org`
+- `aat3261 <at> rit <dot> edu`
